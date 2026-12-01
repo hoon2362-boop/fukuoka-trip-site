@@ -1,4 +1,4 @@
-const CACHE = "fukuoka-trip-v91";
+const CACHE = "fukuoka-trip-v92";
 const baseUrl = new URL("./", self.registration.scope);
 const assetUrl = (path) => new URL(path, baseUrl).toString();
 const STATIC_FILES = [
@@ -8,12 +8,13 @@ const STATIC_FILES = [
   assetUrl("icons/icon-512.png"),
   assetUrl("icons/apple-touch-icon.png"),
   assetUrl("data/schedule-fallback.json"),
+  assetUrl("guides/canal-city-shopping-guide.svg"),
   assetUrl("guides/jr-hakata-hikari-square.jpg"),
   assetUrl("guides/jr-hakata-shinkansen-gate.jpg"),
   assetUrl("guides/jr-kokura-shinkansen-gate.jpg"),
-  assetUrl("assets/app-v91.js"),
-  assetUrl("assets/app-v91.css"),
-  assetUrl("assets/github-app-v91.js"),
+  assetUrl("assets/app-v92.js"),
+  assetUrl("assets/app-v92.css"),
+  assetUrl("assets/github-app-v92.js"),
 ];
 
 self.addEventListener("install", (event) => {

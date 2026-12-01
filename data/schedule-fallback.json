@@ -92,11 +92,11 @@
     "priceDetail": "분수쇼·산책 무료·카페/간식 선택비용 별도",
     "reservationStatus": "예약 불필요",
     "reservationUrl": "https://canalcity.co.jp/",
-    "hours": "상점별 상이",
-    "note": "분수쇼와 야간 산책. 도착일 컨디션이 나쁘면 체류시간을 줄여도 됨",
-    "source": "",
-    "checkedAt": "2026-07-30",
-    "recheckAt": "2026-12-01",
+    "hours": "상점 10:00~21:00(매장별 상이) · 건담 분수쇼 21:00 · 일루미네이션 21:30",
+    "note": "20:35 도착 후 사우스빌딩 1F GAP Kids 먼저(21:00 마감) → 20:55쯤 B1F 선플라자 → 21:00 건담 분수쇼(무료·약 10분). 늦으면 21:30 일루미네이션. 이스트빌딩 2~3F GLOBAL WORK·coca는 아이 옷 대안. 일부 영상 장비 문제 공지가 있으니 당일 공식 시간표 확인.",
+    "source": "https://canalcity.co.jp/event/detail/40",
+    "checkedAt": "2026-12-01",
+    "recheckAt": "2026-12-10",
     "webVisible": "표시"
   },
   {
