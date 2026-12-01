@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="title desc">
   <title id="title">캐널시티 하카타 쇼핑·분수쇼 한눈에 보기</title>
-  <desc id="desc">12월 10일 목요일 20시 35분 도착 후 사우스빌딩 1층 GAP Kids에 먼저 들르고, 21시 지하 1층 선플라자에서 건담 분수쇼를 관람하는 추천 동선입니다. 21시 30분 일루미네이션 대안과 아동복, 인기 매장의 층별 위치를 안내합니다.</desc>
+  <desc id="desc">12월 10일 목요일 20시 35분 도착 후 사우스빌딩 1층 GAP Kids에 먼저 들르고, 21시 지하 1층 선플라자에서 건담 분수쇼를 관람하는 추천 동선입니다. 상점은 21시에 닫지만 분수쇼는 22시 회차까지 있습니다. 19시 이후 모든 공연과 대표 매장 7곳을 안내합니다.</desc>
   <defs>
     <linearGradient id="hero" x2="1" y2="1"><stop stop-color="#102f29"/><stop offset="1" stop-color="#1c5547"/></linearGradient>
     <linearGradient id="show" x2="1" y2="1"><stop stop-color="#edf6e9"/><stop offset="1" stop-color="#faf7e8"/></linearGradient>
@@ -26,6 +26,7 @@
   <text x="665" y="127" fill="#dfefe5" class="bold" font-size="36">쇼핑·분수쇼 한눈에 보기</text>
   <rect x="1170" y="26" width="310" height="48" rx="24" fill="#e1f0e5"/>
   <text x="1325" y="60" text-anchor="middle" class="ink bold" font-size="24">12/10 목 · 20:35 도착</text>
+  <text x="1480" y="158" text-anchor="end" class="white bold" font-size="25">쇼핑 21:00까지  /  분수쇼 22:00 회차까지</text>
 
   <!-- 01: the shortest shopping path and two clothing size references -->
   <rect x="48" y="212" width="698" height="440" rx="27" fill="#fffdf7" stroke="#d4bd8e" stroke-width="2"/>
@@ -47,36 +48,45 @@
   <!-- 02: practical evening show slot, fallback, and viewing location -->
   <rect x="770" y="212" width="718" height="440" rx="27" fill="url(#show)" stroke="#b2cbbb" stroke-width="2"/>
   <rect x="770" y="212" width="718" height="8" rx="4" fill="#5b9d87"/>
-  <text x="802" y="266" class="mint bold" font-size="27">02  분수쇼 추천 회차</text>
-  <text x="797" y="376" class="ink heavy" font-size="108">21:00</text>
-  <text x="1103" y="332" class="ink heavy" font-size="40">건담 분수쇼</text>
-  <text x="1105" y="374" class="muted bold" font-size="28">무료 · 약 10분</text>
-  <rect x="802" y="404" width="654" height="72" rx="15" fill="#dcecdf"/>
-  <text x="823" y="451" class="ink bold" font-size="31">20:55쯤 지하 1층 선플라자로</text>
-  <text x="802" y="524" class="ink bold" font-size="31">놓치면 21:30 일루미네이션</text>
-  <path d="M802 545h654" stroke="#c7d4c7"/>
-  <text x="803" y="584" class="muted" font-size="24">20:00 이매지네이션 · 20:30 일루미네이션</text>
-  <text x="803" y="620" class="muted" font-size="24">22:00 음악 분수 · 당일 공식 시간표 확인</text>
+  <text x="802" y="259" class="mint bold" font-size="27">02  분수쇼 · 19시 이후 전체 회차</text>
+  <text x="797" y="357" class="ink heavy" font-size="100">21:00</text>
+  <text x="1103" y="319" class="ink heavy" font-size="40">건담 분수쇼</text>
+  <text x="1105" y="354" class="muted bold" font-size="26">이번 일정 추천 · 무료 · 10분</text>
+  <rect x="802" y="377" width="654" height="58" rx="15" fill="#dcecdf"/>
+  <text x="823" y="416" class="ink bold" font-size="29">20:55쯤 지하 1층 선플라자로</text>
+  <text x="802" y="474" class="ink bold" font-size="27">21:30 일루미네이션 · 22:00 음악 분수</text>
+  <text x="802" y="505" class="muted" font-size="23">매장이 문을 닫아도 선플라자에서 관람 가능</text>
+  <path d="M802 525h654" stroke="#b7c9bb"/>
+  <text x="803" y="559" class="mint bold" font-size="23">20:35 도착이라 아래 회차는 지나가요</text>
+  <text x="803" y="595" class="ink" font-size="26">19:00 건담 · 19:30 일루미네이션</text>
+  <text x="803" y="629" class="ink" font-size="26">20:00 이매지네이션 · 20:30 일루미네이션</text>
 
   <!-- compact zone cards: recommendations from Korean travel accounts, locations from the official floor guide -->
-  <text x="50" y="718" class="ink heavy" font-size="38">시간이 남으면 · 후기 추천 매장</text>
-  <text x="1485" y="716" text-anchor="end" class="muted" font-size="24">대부분 21:00 마감</text>
+  <text x="50" y="704" class="ink heavy" font-size="35">대표 매장 · GAP 외에 한 곳만 골라도 충분</text>
+  <text x="1485" y="701" text-anchor="end" class="muted" font-size="24">아래 매장 모두 21:00 마감</text>
   <g>
-    <rect x="48" y="744" width="464" height="175" rx="20" fill="#fffdf7" stroke="#d8ddd2" stroke-width="2"/>
-    <text x="72" y="787" class="mint bold" font-size="26">사우스 1F · GAP과 같은 층</text>
-    <text x="72" y="838" class="ink heavy" font-size="36">건담베이스</text>
-    <text x="72" y="879" class="muted" font-size="26">프라모델 · 건담 굿즈</text>
-    <rect x="536" y="744" width="464" height="175" rx="20" fill="#fffdf7" stroke="#d8ddd2" stroke-width="2"/>
-    <text x="560" y="787" class="mint bold" font-size="26">노스빌딩</text>
-    <text x="560" y="838" class="ink heavy" font-size="34">2F 오니츠카타이거</text>
-    <text x="560" y="879" class="muted" font-size="26">3~4F 무인양품</text>
-    <rect x="1024" y="744" width="464" height="175" rx="20" fill="#fffdf7" stroke="#d8ddd2" stroke-width="2"/>
-    <text x="1048" y="787" class="mint bold" font-size="26">센터워크 B1F · 분수 주변</text>
-    <text x="1048" y="838" class="ink heavy" font-size="34">산리오 · 지브리 · 짱구</text>
-    <text x="1048" y="879" class="muted" font-size="26">인형 · 문구 · 캐릭터 선물</text>
+    <rect x="48" y="724" width="464" height="109" rx="17" fill="#fffdf7" stroke="#d8ddd2"/>
+    <text x="68" y="762" class="ink heavy" font-size="29">건담베이스</text><text x="490" y="762" text-anchor="end" class="mint bold" font-size="22">사우스 1F</text>
+    <text x="68" y="803" class="muted" font-size="23">한정 건프라·전시 · 혼잡 시 입장 제한</text>
+    <rect x="536" y="724" width="464" height="109" rx="17" fill="#fffdf7" stroke="#d8ddd2"/>
+    <text x="556" y="762" class="ink heavy" font-size="29">오니츠카타이거</text><text x="978" y="762" text-anchor="end" class="mint bold" font-size="22">노스 2F</text>
+    <text x="556" y="803" class="muted" font-size="23">멕시코 66 · 키즈 운동화 사이즈 확인</text>
+    <rect x="1024" y="724" width="464" height="109" rx="17" fill="#fffdf7" stroke="#d8ddd2"/>
+    <text x="1044" y="762" class="ink heavy" font-size="29">무인양품</text><text x="1466" y="762" text-anchor="end" class="mint bold" font-size="22">노스 3~4F</text>
+    <text x="1044" y="803" class="muted" font-size="23">간식 · 파우치 · 여행용 생활 소품</text>
+
+    <rect x="48" y="845" width="464" height="109" rx="17" fill="#fffdf7" stroke="#d8ddd2"/>
+    <text x="68" y="883" class="ink heavy" font-size="29">산리오 갤러리</text><text x="490" y="883" text-anchor="end" class="mint bold" font-size="22">센터워크 B1F</text>
+    <text x="68" y="924" class="muted" font-size="23">키티·시나모롤 인형 · 키링</text>
+    <rect x="536" y="845" width="464" height="109" rx="17" fill="#fffdf7" stroke="#d8ddd2"/>
+    <text x="556" y="883" class="ink heavy" font-size="29">동구리 공화국</text><text x="978" y="883" text-anchor="end" class="mint bold" font-size="22">센터워크 B1F</text>
+    <text x="556" y="924" class="muted" font-size="23">토토로·지브리 인형 · 생활 소품</text>
+    <rect x="1024" y="845" width="464" height="109" rx="17" fill="#fffdf7" stroke="#d8ddd2"/>
+    <text x="1044" y="883" class="ink heavy" font-size="29">짱구 시네마 퍼레이드</text><text x="1466" y="883" text-anchor="end" class="mint bold" font-size="22">센터워크 B1F</text>
+    <text x="1044" y="924" class="muted" font-size="23">극장판 캐릭터 굿즈 · 기념사진</text>
   </g>
 
-  <path d="M48 943h1440" stroke="#c8d0c3" stroke-width="2"/>
-  <text x="50" y="984" class="mint bold" font-size="23">출처: 캐널시티 공식 공연표·층별 안내</text>
-  <text x="1485" y="982" text-anchor="end" class="muted" font-size="21">일부 영상 장비 이상 공지 · 공식 확인 2026.12.01</text>
+  <path d="M48 972h1440" stroke="#c8d0c3" stroke-width="2"/>
+  <text x="50" y="1004" class="mint bold" font-size="21">공식 공연표·매장 안내 및 한국어 쇼핑 후기 참고</text>
+  <text x="1485" y="1004" text-anchor="end" class="muted" font-size="21">일부 영상 장비 이상 공지 · 방문 당일 확인</text>
 </svg>
