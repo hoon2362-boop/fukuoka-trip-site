@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="title desc">
   <title id="title">캐널시티 하카타 쇼핑·분수쇼 한눈에 보기</title>
-  <desc id="desc">12월 10일 목요일 20시 35분 도착 후 사우스빌딩 1층 GAP Kids에 먼저 들르고, 21시 지하 1층 선플라자에서 건담 분수쇼를 관람하는 추천 동선입니다. 상점은 21시에 닫지만 분수쇼는 22시 회차까지 있습니다. 19시 이후 모든 공연과 대표 매장 7곳을 안내합니다.</desc>
+  <desc id="desc">12월 10일 목요일 20시 35분 도착 후 사우스빌딩 1층 GAP Kids에 먼저 들르고, 21시 지하 1층 선플라자에서 건담 분수쇼를 관람하는 추천 동선입니다. 상점은 21시에 닫지만 분수쇼는 22시 회차까지 있습니다. 19시 이후 모든 공연과 센터워크 2층 아식스를 포함한 대표 매장을 안내합니다.</desc>
   <defs>
     <linearGradient id="hero" x2="1" y2="1"><stop stop-color="#102f29"/><stop offset="1" stop-color="#1c5547"/></linearGradient>
     <linearGradient id="show" x2="1" y2="1"><stop stop-color="#edf6e9"/><stop offset="1" stop-color="#faf7e8"/></linearGradient>
@@ -70,7 +70,8 @@
     <text x="68" y="803" class="muted" font-size="23">한정 건프라·전시 · 혼잡 시 입장 제한</text>
     <rect x="536" y="724" width="464" height="109" rx="17" fill="#fffdf7" stroke="#d8ddd2"/>
     <text x="556" y="762" class="ink heavy" font-size="29">오니츠카타이거</text><text x="978" y="762" text-anchor="end" class="mint bold" font-size="22">노스 2F</text>
-    <text x="556" y="803" class="muted" font-size="23">멕시코 66 · 키즈 운동화 사이즈 확인</text>
+    <path d="M556 778h422" stroke="#d8ddd2"/>
+    <text x="556" y="812" class="ink heavy" font-size="29">아식스 (ASICS)</text><text x="978" y="812" text-anchor="end" class="mint bold" font-size="22">센터워크 2F</text>
     <rect x="1024" y="724" width="464" height="109" rx="17" fill="#fffdf7" stroke="#d8ddd2"/>
     <text x="1044" y="762" class="ink heavy" font-size="29">무인양품</text><text x="1466" y="762" text-anchor="end" class="mint bold" font-size="22">노스 3~4F</text>
     <text x="1044" y="803" class="muted" font-size="23">간식 · 파우치 · 여행용 생활 소품</text>
